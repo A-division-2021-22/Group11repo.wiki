@@ -8,5 +8,5 @@ sl.no |Questions |Answers |Objective/Function/Constraints|
 |5|What should be it's weight |2.5-3 kg|Constraint|
 |6|What's your budget ?|RS 3000/-|Constraint|
 |7|Should it have beep before closing ?|yes|Function|
-|8|||Function|
+|8|What colour do you prefer for the canopy?|Transparent / Off-White|Function|
 
