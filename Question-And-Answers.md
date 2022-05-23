@@ -7,6 +7,6 @@ sl.no |Questions |Answers |Objective/Function/Constraints|
 |4|Do you want any entertainment like music system?|No|Objective|
 |5|What should be it's weight |2.5-3 kg|Constraint|
 |6|What's your budget ?|RS 3000/-|Constraint|
-|7|||Function|
+|7|Should it have beep before closing|yes|Function|
 |8|||Function|
 
