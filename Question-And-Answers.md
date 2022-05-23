@@ -9,4 +9,8 @@ sl.no |Questions |Answers |Objective/Function/Constraints|
 |6|What's your budget ?|RS 3000/-|Constraint|
 |7|Should it have beep before closing ?|yes|Function|
 |8|What colour do you prefer for the canopy?|Transparent / Off-White|Function|
+|9|How many sensors do you need?|2|Constraint|
+|10|which kind  of material do you preffer for the holder bar?|Fibre|Constraint|
+|11|Should the device intiation be coustomizable according to user input for sun(temp)?|Yes|Function|
+|12|What kind of frame material would you preffer?|Aluminium alloy|Objective| 
 
