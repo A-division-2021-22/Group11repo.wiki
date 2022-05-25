@@ -4,7 +4,7 @@
 An open sky restaurants/resort needs an automatic umbrella which gets spread automatically on detecting the UV rays. 
 sl.no |Questions |Answers |Objective/Function/Constraints|
 |-----|----------|--------|-----------------------------|
-|1|Which kind of shelter material do you prefer?|PVC fabric|Objective|
+|1|Which kind of shelter material do you prefer?|PVC material|Objective|
 |2|Should the device be fully Automatic or Semi Automatic?|Semi Automatic|Objective|
 |3|Should the shelter fixed or portable?|Fixed|objective|
 |4|Do you want any entertainment like music system?|No|Objective|
