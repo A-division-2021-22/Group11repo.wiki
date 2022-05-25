@@ -2,8 +2,8 @@
 sl.no |Questions |Answers |Objective/Function/Constraints|
 |-----|----------|--------|-----------------------------|
 |1|Which kind of shelter material do you prefer?|PVC fabric|Objective|
-|2|Should the device be fully Automatic or Semi Automatic?|Automatic|Objective|
-|3|Should the shelter fixed or portable?|Portable|objective|
+|2|Should the device be fully Automatic or Semi Automatic?|Semi Automatic|Objective|
+|3|Should the shelter fixed or portable?|Fixed|objective|
 |4|Do you want any entertainment like music system?|No|Objective|
 |5|What should be it's weight |2.5-3 kg|Constraint|
 |6|What's your budget ?|RS 3000/-|Constraint|
