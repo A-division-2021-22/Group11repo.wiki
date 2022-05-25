@@ -16,7 +16,6 @@ sl.no |Questions |Answers |Objective/Function/Constraints|
 |10|which kind  of material do you preffer  for the holder bar?|Fibre|Constraint|
 |11|Should the device intiation  be coustomizable according to user input for sun(temp)?|Yes |Function |
 |12|What kind of frame material would you preffer? |Aluminium alloy|Objective| 
-|13|Should the canopy be foldable or rigid structure?|Foldable |Function|
-|14|What should be the diameter?|80cm | Constraint|
-|15|Do you prefer any optional accessories?|No |Constraint|
-|16|Should it have charging ports or any other for user hospitality?|No|Objective|
+|13|What should be the surface area?|10-20feet| Constraint|
+|14|Do you prefer any optional accessories?|No |Constraint|
+|15|Should it have charging ports or any other for user hospitality?|No|Objective|
