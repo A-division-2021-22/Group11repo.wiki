@@ -19,3 +19,6 @@ sl.no |Questions |Answers |Objective/Function/Constraints|
 |13|What should be the surface area?|10-20feet| Constraint|
 |14|Do you prefer any optional accessories?|No |Constraint|
 |15|Should it have charging ports or any other for user hospitality?|No|Objective|
+
+## Problem defination:
+Protection from sun rays for outdoor restaurants and Cafe by Sun Shader
