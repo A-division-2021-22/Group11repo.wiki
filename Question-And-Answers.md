@@ -1,18 +1,18 @@
 # Team number- 11
-1.Problem Defination
+1.Problem Definition
 ## Need Statement:
 An open sky restaurants/resort needs an automatic umbrella which gets spread automatically on detecting the UV rays. 
 sl.no |Questions |Answers |Objective/Function/Constraints|
 |-----|----------|--------|-----------------------------|
 |1|Which kind of shelter material do you prefer?|PVC material|Objective|
 |2|Should the device be fully Automatic or Semi Automatic?|Semi Automatic|Objective|
-|3|Should the shelter fixed or portable?|Fixed|objective|
+|3|Should the shelter fixed or portable?|Fixed|Objective|
 |4|Do you want any entertainment like music system?|No|Objective|
 |5|What should be it's area of coverage? |(5x5) ft|Constraint|
 |6|What's your expected budget ?|RS 3000/-|Constraint|
-|7|Whether you require any kind of indication while opertaing ?|yes|Function|
+|7|Whether you require any kind of indication while opertaing ?|Yes|Function|
 |8|What colour do you prefer for the canopy?|Transparent / Off-White|Function|
-|9|what shape of canopy do you prefer?|sphere,square|objective|
+|9|what shape of canopy do you prefer?|Sphere,Square|Objective|
 |10|which kind  of material do you preffer  for the holder bar?|Fibre|Constraint|
 |11|Should the device intiation  be coustomizable according to user input for sun(temp)?|Yes |Function |
 |12|What kind of frame material would you preffer? |Aluminium alloy|Objective| 
@@ -20,5 +20,5 @@ sl.no |Questions |Answers |Objective/Function/Constraints|
 |14|Do you prefer any optional accessories?|No |Constraint|
 |15|Should it have charging ports or any other for user hospitality?|No|Objective|
 
-## Problem defination:
+## Problem definition:
 Protection from sun rays for outdoor restaurants and Cafe by Sun Shader
