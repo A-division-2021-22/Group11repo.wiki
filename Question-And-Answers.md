@@ -8,9 +8,9 @@ sl.no |Questions |Answers |Objective/Function/Constraints|
 |2|Should the device be fully Automatic or Semi Automatic?|Semi Automatic|Objective|
 |3|Should the shelter fixed or portable?|Fixed|objective|
 |4|Do you want any entertainment like music system?|No|Objective|
-|5|What should be it's weight |2.5-3 kg|Constraint|
-|6|What's your budget ?|RS 3000/-|Constraint|
-|7|Should it have beep before closing ?|yes|Function|
+|5|What should be it's area of coverage? |(5x5) ft|Constraint|
+|6|What's your expected budget ?|RS 3000/-|Constraint|
+|7|Whether you require any kind of indication while opertaing ?|yes|Function|
 |8|What colour do you prefer for the canopy?|Transparent / Off-White|Function|
 |9|what shape of canopy do you prefer?|sphere,square|objective|
 |10|which kind  of material do you preffer  for the holder bar?|Fibre|Constraint|
