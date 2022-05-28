@@ -20,5 +20,10 @@ sl.no |Questions |Answers |Objective/Function/Constraints|
 |14|Do you prefer any optional accessories?|No |Constraint|
 |15|Should it have charging ports or any other for user hospitality?|No|Objective|
 
-## Problem definition:
-Protection from sun rays for outdoor restaurants and Cafe by Sun Shader
+## 1.2 basic survey requirements
+
+|SL.NO|Observation from surveys|Requirements|
+|-----|------------------------|------------|
+|01|cost|upto 3000\|
+|02|Operation of the machine|The machine must be semi automatic|
+|03|Type of Material used|PVC Materials|
