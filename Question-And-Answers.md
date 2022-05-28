@@ -24,6 +24,6 @@ sl.no |Questions |Answers |Objective/Function/Constraints|
 
 |SL.NO|Observation from surveys|Requirements|
 |-----|------------------------|------------|
-|01|cost|upto 3000\|
+|01|cost|upto Rs3000|
 |02|Operation of the machine|The machine must be semi automatic|
 |03|Type of Material used|PVC Materials|
