@@ -5,3 +5,6 @@
 |2|It creates cool shade|
 |3|Enchances indoor comfort|
 |4|It reduces the amount energy required for lighting|
+|5|It reduces the extra energy costs|
+|6|It reduces glare|
+|7|It gains heat and helps keep building cool and comfortable| 
