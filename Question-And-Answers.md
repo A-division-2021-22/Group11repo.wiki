@@ -10,7 +10,7 @@ sl.no |Questions |Answers |Objective/Function/Constraints|
 |4|Do you want any entertainment like music system?|No|Objective|
 |5|What should be it's area of coverage? |(5x5) ft|Constraint|
 |6|What's your expected budget ?|RS 3000/-|Constraint|
-|7|Whether you require any kind of indication while opertaing ?|Yes|Function|
+|7|Whether you require any kind of indication while operating ?|Yes|Function|
 |8|What colour do you prefer for the canopy?|Transparent / Off-White|Function|
 |9|what shape of canopy do you prefer?|Sphere,Square|Objective|
 |10|which kind  of material do you preffer  for the holder bar?|Fibre|Constraint|
@@ -41,3 +41,22 @@ sl.no |Questions |Answers |Objective/Function/Constraints|
 |01|transparent/of white|
 |02||
 |03|
+
+Problem Definition Version 1.1 :-
+
+
+
+
+## 1.4-Identifying Constraints:-
+Step:-Prepare a list of design constraints.
+```
+Table 4:-Identified Constraints as listed below
+```
+|Sl No.|Identified Constraints|
+|------|----------------------|
+|01|It's coverage area should be 5x5 ft.|
+|02|Expenditure on this should not exceed Rs.3000/-.|
+|03|The skeleton of the structure should be of Fibre Material.|
+|04|The shelter material should be PVC Material.|
+|05|Surface area should be 10-20 ft.|
+|06|Should not consist of any additional accessories.|
