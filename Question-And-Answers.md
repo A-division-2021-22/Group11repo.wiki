@@ -35,3 +35,8 @@ sl.no |Questions |Answers |Objective/Function/Constraints|
 |02| Fixed|
 |03|Semi automatic|
 |04|PVC|
+## Establish functions
+|Sl.no|Functions|
+|01|transparent/of white|
+|02||
+|03|
