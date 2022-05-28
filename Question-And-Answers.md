@@ -37,6 +37,7 @@ sl.no |Questions |Answers |Objective/Function/Constraints|
 |04|PVC|
 ## Establish functions
 |Sl.no|Functions|
+|-----|---------|
 |01|transparent/of white|
 |02||
 |03|
