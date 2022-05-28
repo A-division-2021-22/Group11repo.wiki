@@ -47,10 +47,10 @@ Problem Definition Version 1.1 :-
 
 
 
-## 1.4-Identifying Constraints:-
+## 1.5-Identifying Constraints:-
 Step:-Prepare a list of design constraints.
 ```
-Table 4:-Identified Constraints as listed below
+Table 5:-Identified Constraints as listed below
 ```
 |Sl No.|Identified Constraints|
 |------|----------------------|
