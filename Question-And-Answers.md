@@ -20,13 +20,13 @@ sl.no |Questions |Answers |Objective/Function/Constraints|
 |14|Do you prefer any optional accessories?|No |Constraint|
 |15|Should it have charging ports or any other for user hospitality?|No|Objective|
 
-## 1.2 basic survey requirements
+## 1.2 Basic Survey Requirements
 
-|SL.NO|Observation from surveys|Requirements|
+|SL.NO|Observation from Surveys|Requirements|
 |-----|------------------------|------------|
-|01|cost|upto Rs3000|
-|02|Operation of the machine|The machine must be semi automatic|
-|03|Type of Material used|PVC Materials|
+|01|Cost|Upto Rs3000|
+|02|Operation of the machine|The machine must be Semi automatic|
+|03|Type of Material used|PVC Material|
 
 ## 1.3 Identify client's objectives
 |SL.No| Objectives|
