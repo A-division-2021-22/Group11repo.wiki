@@ -11,7 +11,7 @@ sl.no |Questions |Answers |Objective/Function/Constraints|
 |5|What should be it's area of coverage? |(5x5) ft|Constraint|
 |6|What's your expected budget ?|RS 3000/-|Constraint|
 |7|Whether you require any kind of indication while operating ?|Yes|Function|
-|8|What colour do you prefer for the canopy?|Transparent / Off-White|Function|
+|8|What colour do you prefer for the canopy?|Transparent / Off-White|Objective|
 |9|what shape of canopy do you prefer?|Sphere,Square|Objective|
 |10|which kind  of material do you preffer  for the holder bar?|Fibre|Constraint|
 |11|Should the device intiation  be coustomizable according to user input for sun(temp)?|Yes |Function |
