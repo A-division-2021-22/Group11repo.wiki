@@ -8,3 +8,7 @@
 |5|It reduces the extra energy costs|
 |6|It reduces glare|
 |7|It gains heat and helps keep building cool and comfortable| 
+
+# 2.2 Functional tree
+
+<img src="https://github.com/A-division-2021-22/Group11repo/blob/main/Blank%20diagram.jpeg" width=500>
