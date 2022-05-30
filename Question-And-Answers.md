@@ -25,7 +25,7 @@ sl.no |Questions |Answers |Objective/Function/Constraints|
 |SL.NO|Observation from Surveys|Requirements|
 |-----|------------------------|------------|
 |01|Cost|Upto Rs3000|
-|02|Operation of the machine|The machine must be Semi automatic|
+|02|Operation of the machine|The machine must be automatic|
 |03|Type of Material used|PVC Material|
 
 ## 1.3 Identify client's objectives
@@ -33,9 +33,9 @@ sl.no |Questions |Answers |Objective/Function/Constraints|
 |-----|-----------|
 |01| Sun shadder|
 |02| Fixed|
-|03|Semi automatic|
+|03|Automatic|
 |04|PVC|
-## 1.4Establish functions
+## 1.4 Establish functions
 |Sl.no|Functions|
 |-----|---------|
 |01|transparent/of white|
