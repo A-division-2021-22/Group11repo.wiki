@@ -35,6 +35,7 @@ sl.no |Questions |Answers |Objective/Function/Constraints|
 |02| Fixed|
 |03|Automatic|
 |04|PVC|
+
 ## 1.4 Establish functions
 |Sl.no|Functions|
 |-----|---------|
