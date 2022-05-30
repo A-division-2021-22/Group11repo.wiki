@@ -5,7 +5,7 @@ An open sky restaurants/resort needs an automatic umbrella which gets spread aut
 sl.no |Questions |Answers |Objective/Function/Constraints|
 |-----|----------|--------|-----------------------------|
 |1|Which kind of shelter material do you prefer?|PVC material|Objective|
-|2|Should the device be fully Automatic or Semi Automatic?|Semi Automatic|Objective|
+|2|Should the device be fully Automatic or Semi Automatic?|Automatic|Objective|
 |3|Should the shelter fixed or portable?|Fixed|Objective|
 |4|Do you want any entertainment like music system?|No|Objective|
 |5|What should be it's area of coverage? |(5x5) ft|Constraint|
