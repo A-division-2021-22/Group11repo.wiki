@@ -33,16 +33,17 @@ sl.no |Questions |Answers |Objective/Function/Constraints|
 ## 1.3 Identify client's objectives
 |SL.No| Objectives|
 |-----|-----------|
-|01| Sun shadder|
+|01| Sun shader|
 |02| Fixed|
 |03|Automatic|
-|04|PVC|
+|04|PVC| 
+## Problem Defination 1.3 : The sun shader is fixed ,it should be automatic and the material used should be PVC.
 
 ## 1.4 Establish functions
 |Sl.no|Functions|
 |-----|---------|
 |01|transparent/of white|
-|02||
+|02|                    |
 |03|
 
 Problem Definition Version 1.1 :-
