@@ -27,7 +27,8 @@ sl.no |Questions |Answers |Objective/Function/Constraints|
 |01|Cost|Upto Rs3000|
 |02|Operation of the machine|The machine must be automatic|
 |03|Type of Material used|PVC Material|
-Problem Defination 1.2 : The cost of the product should be upto 3000Rs.The operation of machine must be automatic and the type of material used is PVC material.
+
+### Problem Defination 1.2 : The cost of the product should be upto 3000Rs.The operation of machine must be automatic and the type of material used is PVC material.
 
 ## 1.3 Identify client's objectives
 |SL.No| Objectives|
