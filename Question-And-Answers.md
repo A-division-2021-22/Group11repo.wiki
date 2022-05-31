@@ -1,9 +1,9 @@
 # Team number- 11
 1.Problem Definition
 ## Need Statement:
-An open sky restaurants/resort needs an automatic umbrella which gets spread automatically on detecting the UV rays. 
-sl.no |Questions |Answers |Objective/Function/Constraints|
-|-----|----------|--------|-----------------------------|
+An open to sky restaurants needs an automatic sun shader portico. 
+|sl.no |Questions |Answers |Objective/Function/Constraints|
+|------|----------|--------|------------------------------|
 |1|Which kind of shelter material do you prefer?|PVC material |Objective|
 |2|Should the device be fully Automatic or Semi Automatic?|Automatic|Objective|
 |3|Should the shelter be fixed or portable?|Fixed|Objective|
