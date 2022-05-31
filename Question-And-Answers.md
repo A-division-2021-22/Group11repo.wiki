@@ -6,16 +6,16 @@ sl.no |Questions |Answers |Objective/Function/Constraints|
 |-----|----------|--------|-----------------------------|
 |1|Which kind of shelter material do you prefer?|PVC material|Objective|
 |2|Should the device be fully Automatic or Semi Automatic?|Automatic|Objective|
-|3|Should the shelter fixed or portable?|Fixed|Objective|
+|3|Should the shelter be fixed or portable?|Fixed|Objective|
 |4|Do you want any entertainment like music system?|No|Objective|
 |5|What should be it's area of coverage? |(5x5) ft|Constraint|
 |6|What's your expected budget ?|RS 3000/-|Constraint|
 |7|Whether you require any kind of indication while operating ?|Yes|Function|
-|8|What colour do you prefer for the canopy?|Transparent / Off-White|Objective|
-|9|what shape of canopy do you prefer?|Sphere,Square|Objective|
-|10|which kind  of material do you preffer  for the holder bar?|Fibre|Constraint|
+|8|What colour do you prefer for the shelter?|Transparent / Off-White|Objective|
+|9|What shape of shelter do you prefer?|Sphere,Square|Objective|
+|10|Which kind  of material do you prefer  for the holder bar?|Fibre|Constraint|
 |11|Should the device intiation  be coustomizable according to user input for sun(temp)?|Yes |Function |
-|12|What kind of frame material would you preffer? |Aluminium alloy|Objective| 
+|12|What kind of frame material would you prefer? |Aluminium alloy|Objective| 
 |13|What should be the surface area?|10-20feet| Constraint|
 |14|Do you prefer any optional accessories?|No |Constraint|
 |15|Should it have charging ports or any other for user hospitality?|No|Objective|
