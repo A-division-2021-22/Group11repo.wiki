@@ -60,4 +60,4 @@ Problem Definition Version 1.1:-
 Design a Sun-Shader covering area of 5ft x 5ft having the expenditure within Rs.3000/-, with the shelter material as PVC and omitting any other additional accessories to it.
 
 ## Concluded problem definition :
-Design a automatic fixed sun shader portico which provides cool shade.The shelter material is PVC and the cost of the product must be upto Rs:3000,the coverage area should be 5x5ft.
+Design a automatic fixed sun shader portico which provides cool shade.The shelter material is PVC and the cost of the product must be upto Rs:3000,the coverage area should be 5x5ft.It initializes the mechanism at absolute temperature with the help of sensors in the presence of human beings.
