@@ -50,10 +50,6 @@ Problem Definition Version 1.1 :-
 
 
 ## 1.5-Identifying Constraints:-
-Step:-Prepare a list of design constraints.
-```
-Table 5:-Identified Constraints as listed below
-```
 |Sl No.|Identified Constraints|
 |------|----------------------|
 |01|It's coverage area should be 5x5 ft.|
