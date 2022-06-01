@@ -58,3 +58,5 @@ Problem Definition Version 1.1:-
 
 ## Problem Definition version 1.5:-
 Design a Sun-Shader covering area of 5ft x 5ft having the expenditure within Rs.3000/-, with the shelter material as PVC and omitting any other additional accessories to it.
+
+## Concluded problem definition :
