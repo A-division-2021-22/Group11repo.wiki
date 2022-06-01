@@ -21,9 +21,8 @@ An open to sky restaurants needs an automatic sun shader portico.
 
 |SL.NO|Observation from Surveys|Requirements|
 |-----|------------------------|------------|
-|01|Cost|Upto Rs3000|
-|02|Operation of the machine|The machine must be automatic|
-|03|Type of Material used|PVC Material|
+|01|Detection of temperature|Sensors|
+|02|A shader's covering material|PVC fabric|
 
 ### Problem Definition 1.2 : The cost of the product should be upto 3000Rs.The operation of machine must be automatic and the type of material used is PVC material.
 
