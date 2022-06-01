@@ -44,9 +44,7 @@ An open to sky restaurants needs an automatic sun shader portico.
 |02|Sensors|
 |03|DC motor|
 
-Problem Definition Version 1.1 :-
-
-
+Problem Definition Version 1.1:-
 
 
 ## 1.5-Identifying Constraints:-
@@ -58,3 +56,6 @@ Problem Definition Version 1.1 :-
 |04|The shelter material should be PVC Material.|
 |05|Surface area should be 10-20 ft.|
 |06|Should not consist of any additional accessories.|
+
+## Problem Definition version 1.5:-
+## Design an automatic fixed Sun-Shader which is capable to initialize the mechanism at absolute temperature in the presence of human beings while using PVC material for the shelter.
