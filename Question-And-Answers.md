@@ -11,7 +11,7 @@ An open to sky restaurants needs an automatic sun shader portico.
 |5|As you are proposing for portico kind shader,is it fine if we fix column or beam frame?|Yes, anything is fine as per your convenience|Objective|
 |6|Does the aesthetic matters?|Yes|Objective|
 |7|Whether the shader mechanism should operate automatically or semi-automatically ?|Automatic|Function|
-|8|At what height should the shader be placed?|8ft-10ft|Objective|
+|8|At what height should the shader be placed?|8ft-10ft|Constraint|
 |9|Do you need any other features like self-cleaning to be added for proposed shader?|No|Objective|
 |10|Which kind  of material do you prefer  for the holder bar?|Fibre|Constraint|
 |11|Should the device intiation  be coustomizable according to user input for sun(temp)?|Yes |Function |
@@ -51,11 +51,9 @@ Problem Definition Version 1.1:-
 ## 1.5-Identifying Constraints:-
 |Sl No.|Identified Constraints|
 |------|----------------------|
-|01|It's coverage area should be 5x5 ft.|
-|02|Expenditure on this should not exceed Rs.3000/-.|
-|03|The skeleton of the structure should be of Fibre Material.|
-|04|The shelter material should be PVC Material.|
-|05|Should not consist of any additional accessories.|
+|01|Restaurant land area is 1200 sqft.|
+|02|Shader coverage area is 60 sqft.|
+|03|||
 
 ## Problem Definition version 1.5:-
 Design a Sun-Shader covering area of 5ft x 5ft having the expenditure within Rs.3000/-, with the shelter material as PVC and omitting any other additional accessories to it.
