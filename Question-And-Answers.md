@@ -58,4 +58,4 @@ Problem Definition Version 1.1:-
 |06|Should not consist of any additional accessories.|
 
 ## Problem Definition version 1.5:-
-## Design an automatic fixed Sun-Shader which is capable to initialize the mechanism at absolute temperature in the presence of human beings while using PVC material for the shelter.
+Design a Sun-Shader covering area of 5ft x 5ft having the expenditure within Rs.3000/-, with the shelter material as PVC and omitting any other additional accessories to it.
