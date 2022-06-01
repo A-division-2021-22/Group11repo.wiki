@@ -40,9 +40,9 @@ An open to sky restaurants needs an automatic sun shader portico.
 ## 1.4 Establish functions
 |Sl.no|Functions|
 |-----|---------|
-|01|transparent/of white|
-|02|sensors|
-|03|
+|01|Transparent/of white|
+|02|Sensors|
+|03|DC motor|
 
 Problem Definition Version 1.1 :-
 
