@@ -36,7 +36,7 @@ An open to sky restaurants needs an automatic sun shader portico.
 |05|Non self cleaning|
 
  
-## Problem Definition 1.3 :The cost of the product should be upto 3000Rs.The operation of machine must be automatic and the type of material used is PVC material. The sun shader is fixed.
+## Problem Definition 1.3 :The cost of the product should be upto 3000Rs.The operation of machine must be automatic and the type of material used is PVC material. The sun shader must be fixed.
 
 ## 1.4 Establish functions
 |Sl.no|Functions|
@@ -53,7 +53,6 @@ Problem Definition Version 1.1:-
 |------|----------------------|
 |01|Restaurant land area is 1200 sqft.|
 |02|Shader coverage area is 60 sqft.|
-|03|||
 
 ## Problem Definition version 1.5:-
 Design a automatic fixed sun shader portico which provides cool shade.The shelter material is PVC and the cost of the product must be upto Rs:3000,the coverage area should be 5x5ft.It initializes the mechanism at absolute temperature with the help of sensors in the presence of human beings.
