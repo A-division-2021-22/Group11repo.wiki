@@ -54,8 +54,7 @@ Problem Definition Version 1.1:-
 |02|Expenditure on this should not exceed Rs.3000/-.|
 |03|The skeleton of the structure should be of Fibre Material.|
 |04|The shelter material should be PVC Material.|
-|05|Surface area should be 10-20 ft.|
-|06|Should not consist of any additional accessories.|
+|05|Should not consist of any additional accessories.|
 
 ## Problem Definition version 1.5:-
 Design a Sun-Shader covering area of 5ft x 5ft having the expenditure within Rs.3000/-, with the shelter material as PVC and omitting any other additional accessories to it.
