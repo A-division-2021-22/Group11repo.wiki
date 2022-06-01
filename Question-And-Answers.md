@@ -15,10 +15,7 @@ An open to sky restaurants needs an automatic sun shader portico.
 |9|What shape of shelter do you prefer?|Sphere,Square|Objective|
 |10|Which kind  of material do you prefer  for the holder bar?|Fibre|Constraint|
 |11|Should the device intiation  be coustomizable according to user input for sun(temp)?|Yes |Function |
-|12|What kind of frame material would you prefer? |Aluminium alloy|Objective| 
-|13|What should be the surface area?|10-20feet| Constraint|
-|14|Do you prefer any optional accessories?|No |Constraint|
-|15|Should it have charging ports or any other for user hospitality?|No|Objective|
+
 
 ## 1.2 Basic Survey Requirements
 
