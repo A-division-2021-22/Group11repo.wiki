@@ -15,7 +15,7 @@
  
 # 2.3 Functional clustering
 
-![Flowchart (1)](https://user-images.githubusercontent.com/105357978/171352657-d81b574c-0dd0-4798-9e86-4930269b12d5.jpeg) width ="400"
+![Flowchart (1)](https://user-images.githubusercontent.com/105357978/171352657-d81b574c-0dd0-4798-9e86-4930269b12d5.jpeg)
 
 
 
