@@ -33,6 +33,7 @@ An open to sky restaurants needs an automatic sun shader portico.
 |02| Portico type shader|
 |03|Convinient frame|
 |04|Aesthetic|
+|05|Non self cleaning|
 
  
 ## Problem Definition 1.3 : The sun shader is fixed ,it should be automatic and the material used should be PVC.
