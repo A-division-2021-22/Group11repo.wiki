@@ -10,9 +10,9 @@ An open to sky restaurants needs an automatic sun shader portico.
 |4|Which is the area that needs to be shaded|12ftx5ft =60 sqft|Constraint|
 |5|As you are proposing for portico kind shader,is it fine if we fix column or beam frame?|Yes, anything is fine as per your convenience|Objective|
 |6|Does the aesthetic matters?|Yes|Objective|
-|7|Whether you require any kind of indication while operating ?|Yes|Function|
-|8|What colour do you prefer for the shelter?|Transparent / Off-White|Objective|
-|9|What shape of shelter do you prefer?|Sphere,Square|Objective|
+|7|Whether the shader mechanism should operate automatically or semi-automatically ?|Yes,Automatic|Function|
+|8|At what height should the shader be placed?|8ft-10ft|Objective|
+|9|Do you need any other features like self-cleaning to be added for proposed shader?|No|Objective|
 |10|Which kind  of material do you prefer  for the holder bar?|Fibre|Constraint|
 |11|Should the device intiation  be coustomizable according to user input for sun(temp)?|Yes |Function |
 
