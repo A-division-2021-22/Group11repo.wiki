@@ -1,8 +1,8 @@
 # 2.1 Establishing Functions
 |sl.No|Functions|
 |-----|---------|
-|1|Protects from sun rays|
-|2|It creates cool shade|
+|1|Detects the particular tempreature|
+|2|Initialize the mechanism at appropriate tempreature variation in presence of people below the shelter|
 |3|Enchances indoor comfort|
 |4|It reduces the amount energy required for lighting|
 |5|It reduces the extra energy costs|
