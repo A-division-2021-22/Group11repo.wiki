@@ -25,7 +25,7 @@ An open to sky restaurants needs an automatic sun shader portico.
 |02|Operation of the machine|The machine must be automatic|
 |03|Type of Material used|PVC Material|
 
-### Problem Defination 1.2 : The cost of the product should be upto 3000Rs.The operation of machine must be automatic and the type of material used is PVC material.
+### Problem Definition 1.2 : The cost of the product should be upto 3000Rs.The operation of machine must be automatic and the type of material used is PVC material.
 
 ## 1.3 Identify client's objectives
 |SL.No| Objectives|
@@ -35,7 +35,7 @@ An open to sky restaurants needs an automatic sun shader portico.
 |03|Automatic|
 |04|PVC|
  
-## Problem Defination 1.3 : The sun shader is fixed ,it should be automatic and the material used should be PVC.
+## Problem Definition 1.3 : The sun shader is fixed ,it should be automatic and the material used should be PVC.
 
 ## 1.4 Establish functions
 |Sl.no|Functions|
@@ -60,3 +60,4 @@ Problem Definition Version 1.1:-
 Design a Sun-Shader covering area of 5ft x 5ft having the expenditure within Rs.3000/-, with the shelter material as PVC and omitting any other additional accessories to it.
 
 ## Concluded problem definition :
+Design a automatic fixed sun shader portico which provides cool shade.
