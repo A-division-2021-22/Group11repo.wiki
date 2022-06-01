@@ -3,8 +3,8 @@
 |-----|---------|
 |1|Detects the particular tempreature|
 |2|Initialize the mechanism at appropriate tempreature variation in presence of people below the shelter|
-|3|Enchances indoor comfort|
-|4|It reduces the amount energy required for lighting|
+|3|Must cover the proposed entire area|
+|4|The covering material should be of such that it provides coolness below|
 |5|It reduces the extra energy costs|
 |6|It reduces glare|
 |7|It gains heat and helps keep building cool and comfortable| 
