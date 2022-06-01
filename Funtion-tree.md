@@ -6,7 +6,7 @@
 |3|Must cover the proposed entire area|
 |4|The covering material should be of such that it provides coolness below|
 |5|The frame that is to be proposed should be stiff and made stable easily|
-|6|It reduces glare|
+|6|The covering material should be able to withstand high wind breeze|
 |7|It gains heat and helps keep building cool and comfortable| 
 
 # 2.2 Function tree
