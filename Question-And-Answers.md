@@ -7,9 +7,9 @@ An open to sky restaurants needs an automatic sun shader portico.
 |1|What is the type of restaurant?|Semi open air restaurant |Objective|
 |2|Which part of restaurant area is to be shaded?|The outdoor area which should be similar to portico type.|Objective|
 |3|What is the land area of your restaurant?|30x40ft=1200sqft|Constraint|
-|4|Which is the area that needs to be shaded|12ftx5ft =60 sqft|constraint|
-|5|As you proposing for portico kind shadder,is it fine if we fix column or beam frame|yes anything is fine as per your convenience|objective|
-|6|Does the aesthetic matters?|yes|objective|
+|4|Which is the area that needs to be shaded|12ftx5ft =60 sqft|Constraint|
+|5|As you are proposing for portico kind shader,is it fine if we fix column or beam frame?|Yes, anything is fine as per your convenience|Objective|
+|6|Does the aesthetic matters?|Yes|Objective|
 |7|Whether you require any kind of indication while operating ?|Yes|Function|
 |8|What colour do you prefer for the shelter?|Transparent / Off-White|Objective|
 |9|What shape of shelter do you prefer?|Sphere,Square|Objective|
