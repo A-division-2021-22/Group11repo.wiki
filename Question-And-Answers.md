@@ -4,9 +4,9 @@
 An open to sky restaurants needs an automatic sun shader portico. 
 |sl.no |Questions |Answers |Objective/Function/Constraints|
 |------|----------|--------|------------------------------|
-|1|Which kind of shelter material do you prefer?|PVC material |Objective|
-|2|Should the device be fully Automatic or Semi Automatic?|Automatic|Objective|
-|3|Should the shelter be fixed or portable?|Fixed|Objective|
+|1|What is the type of restaurant?|Semi open air restaurant |Objective|
+|2|Which part of restaurant area is to be shaded?|The outdoor area which should be similar to portico type.|Objective|
+|3|What is the land area of your restaurant?|30x40ft=1200sqft|Constraint|
 |4|Do you want any entertainment like music system?|No|Objective|
 |5|What should be it's area of coverage? |(5x5) ft|Constraint|
 |6|What's your expected budget ?|RS 3000/-|Constraint|
