@@ -13,8 +13,8 @@ An open to sky restaurants needs an automatic sun shader portico.
 |7|Whether the shader mechanism should operate automatically or semi-automatically ?|Automatic|Function|
 |8|At what height should the shader be placed?|8ft-10ft|Constraint|
 |9|Do you need any other features like self-cleaning to be added for proposed shader?|No|Objective|
-|10|Which kind  of material do you prefer  for the holder bar?|Fibre|Constraint|
-|11|Should the device intiation  be coustomizable according to user input for sun(temp)?|Yes |Function |
+|10|What's your budget?|Upto 3000Rs(for prototype)|Constraint|
+|11|Do you need any indication while Shader is operated|Yes |Function |
 
 
 ## 1.2 Basic Survey Requirements
@@ -41,11 +41,10 @@ An open to sky restaurants needs an automatic sun shader portico.
 ## 1.4 Establish functions
 |Sl.no|Functions|
 |-----|---------|
-|01|Transparent/of white|
-|02|Sensors|
-|03|DC motor|
+|01|Sensors|
+|02|DC motor|
 
-Problem Definition Version 1.1:-
+Problem Definition 1.4:-The cost of the product should be upto 3000Rs.The operation of machine must be automatic and the type of material used is PVC material.The sun Shader must be fixed.Sensors are used to detect the temperature and the DC motors are used to move the roof of the sun shader.
 
 
 ## 1.5-Identifying Constraints:-
@@ -54,5 +53,5 @@ Problem Definition Version 1.1:-
 |01|Restaurant land area is 1200 sqft.|
 |02|Shader coverage area is 60 sqft.|
 
-## Problem Definition version 1.5:-
+## Problem Definition 1.5:-
 Design a automatic fixed sun shader portico which provides cool shade.The shelter material is PVC and the cost of the product must be upto Rs:3000,the coverage area should be 5x5ft.It initializes the mechanism at absolute temperature with the help of sensors in the presence of human beings.
