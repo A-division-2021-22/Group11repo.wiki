@@ -33,7 +33,7 @@ An open to sky restaurants needs an automatic sun shader portico.
 |02| Portico type shader|
 |03|Convinient frame|
 |04|Aesthetic|
-|05|Non self cleaning|
+|05|Non self-cleaning|
 
  
 ## Problem Definition 1.3 :The cost of the product should be upto 3000Rs.The operation of machine must be automatic and the type of material used is PVC material. The sun shader must be fixed.
