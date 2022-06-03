@@ -11,7 +11,7 @@
 
 # 2.2 Function tree
 
-<img src="https://github.com/A-division-2021-22/Group11repo/blob/main/Blank%20diagram.jpeg" width=500>
+
  
 # 2.3 Functional clustering
 
