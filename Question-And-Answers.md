@@ -53,4 +53,4 @@ An open to sky restaurants needs an automatic sun shader portico.
 |01|Restaurant land area is 1200 sqft.|
 |02|Shader coverage area is 60 sqft.|
 
-## Problem Definition 1.5:-Design a automatic fixed sun shader portico which provides cool shade.The shelter material is PVC and the cost of the product must be upto Rs:3000,the coverage area should be 5x5ft.It initializes the mechanism at absolute temperature with the help of sensors in the presence of human beings.
+## Problem Definition 1.5:- An semi open to sky resturant needs an aesthetic automatic sun shader portico of 60sqft at 8-10th feet height from floor level which should be sensor based and covering material shall be wind and heat resistant with any sort of convenient frame. The operation of mechanism shall be indicative and budget shall be limited till 3000/- only.
