@@ -53,4 +53,4 @@ An open to sky restaurants needs an automatic sun shader portico.
 |01|Restaurant land area is 1200 sqft.|
 |02|Shader coverage area is 60 sqft.|
 
-## Problem Definition 1.5:- An semi open to sky resturant needs an aesthetic automatic sun shader portico of 60sqft at 8-10th feet height from floor level which should be sensor based and covering material shall be wind and heat resistant with any sort of convenient frame. The operation of mechanism shall be indicative and budget shall be limited till 3000/- only.
+## Problem Definition 1.5:-
