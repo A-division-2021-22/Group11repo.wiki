@@ -31,7 +31,7 @@ An open to sky restaurants needs an automatic sun shader portico.
 |-----|-----------|
 |01| Semi open air restaurant|
 |02| Portico type shader|
-|03|Convinient frame|
+|03|Convenient frame|
 |04|Aesthetic|
 |05|Non self-cleaning|
 
