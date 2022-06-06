@@ -12,8 +12,8 @@ An open to sky restaurants needs an automatic sun shader portico.
 |7|Whether the shader mechanism should operate automatically or semi-automatically ?|Automatic| Function|
 |8|At what height should the shader be placed?|8ft-10ft|Constraint|
 |9|Do you need any other features like self-cleaning to be added for proposed shader?|No| Objective|
-|10|What's your budget?|Upto 3000Rs(for prototype)|Constraint|
-|11|Do you need any indication while Shader is operated |Yes |Function |
+|10|What's your expected budget?|Upto 3000Rs(for prototype)|Constraint|
+|11|Do you need any indication while Shader is operated ?|Yes |Function |
 
 
 ## 1.2 Basic Survey Requirements:-
