@@ -1,5 +1,4 @@
 # Team number- 11
-1.Problem Definition:-
 ## Need Statement:
 An open to sky restaurants needs an automatic sun shader portico. 
 |sl.no |Questions |Answers |Objective/Function/Constraints|
