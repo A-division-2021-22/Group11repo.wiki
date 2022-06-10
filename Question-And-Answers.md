@@ -18,7 +18,7 @@ An open to sky restaurants needs an automatic sun shader portico.
 
 ## 1.2 Basic Survey Requirements:-
 
-|SL.NO| Observation from Surveys| Requirements|
+|SL.NO| Observation from Survey| Requirements|
 |-----|------------------------|------------|
 |01|Detection of temperature |Sensors|
 |02|Wind and heat resistant material |PVC fabric|
@@ -42,7 +42,7 @@ An open to sky restaurants needs an automatic sun shader portico.
 ## 1.4 identifying functions:-
 |Sl.no|Functions|
 |-----|---------|
-|01|An sensors based shader for automatic opertion |
+|01|An sensors based shader for automatic operation |
 |02|Indication while operating|
 
 ## Problem Definition 1.4:
