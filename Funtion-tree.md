@@ -1,8 +1,8 @@
 # 2.1 Establishing Functions
 |sl.No|Functions from user perspective| Functions from design perspective| 
 |-----|---------|-----------------|
-|1|Sun shader|Detects the particular tempreature|
-|2||Initialize the mechanism at appropriate tempreature variation in presence of people below the shelter|
+|1|Sun shader|Detects the particular temperature|
+|2||Initialize the mechanism at appropriate temperature variation in presence of people below the shelter|
 |3||Must cover the proposed entire area|
 |4||The covering material should be of such that it provides coolness below|
 |5||The frame that is to be proposed should be stiff and made stable easily|
