@@ -57,4 +57,4 @@ An semi open to sky restaurant needs an aesthetic automatic sun shader portico w
 |04|Budget upto 3000/-|
 
 ## Problem Definition 1.5:
-An semi open to sky restaurant needs an aesthetic sun shader portico which should be sensor based and covering material shall be wind and heat resistant with any sort of convenient frame. The operation of mechanism shall be indicative and budget shall be limited till 3000/-only.
+A semi open to sky restaurant is seeking for an aesthetic sun shader portico with its automatic functioning by making use of some tech based sensors , along with indication system while integrating use of wind and heat resistant material as PVC Fabric  , covering area up to 60 sqft having any convenient frame skeleton getting placed from 8ft to a maximum extent of 10ft , sanctioning expenditure on it up to Rs.3000/-.
