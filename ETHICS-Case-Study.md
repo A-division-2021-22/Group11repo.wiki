@@ -4,7 +4,9 @@ Rachel works as a Quality Assurance Engineer at a large electronics company. She
 Rachel's company has a contract with another company which makes the chips which are incorporated into the servers Rachel's company makes. 
 
 
-### Team Member Solution 4 :
+### Team Member 1 :
+RollNo:118
+
 <pre>
  Q1.What is the Ethical Dilemma in the case study ?<br>
 Sol-The dilemma in the case study is whether Quality Assurance Engineer Rachel should ship that product or not, which are not assured to be defect free.<br>
@@ -18,3 +20,10 @@ Q3.Mention which solution did you choose? Justify by relating it to NSPE canons/
 Sol-I would choose to go for solution 3.<br>
     According to canon 1, 5 one firm should sincerely look for the for the gain of trust and have a fair competition.<br>
 <pre>
+
+###Team Member 2:
+RollNo:155
+
+Q1.What are Ethical Dilemma in the case study?
+Sol-The Ethical Dilemma in this case study is,whether Rachel should ship the chips or not as she has a short amount of time between the release of each next new product.Rachel is sending out the products that has possibility of causing physical harm to the customer.
+
