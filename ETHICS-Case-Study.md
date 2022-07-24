@@ -24,6 +24,7 @@ Sol-I would choose to go for solution 3.<br>
 ###Team Member 2:
 RollNo:155
 
-Q1.What are Ethical Dilemma in the case study?
+<pre>
+ Q1.What are Ethical Dilemma in the case study?
 Sol-The Ethical Dilemma in this case study is,whether Rachel should ship the chips or not as she has a short amount of time between the release of each next new product.Rachel is sending out the products that has possibility of causing physical harm to the customer.
 
