@@ -1,4 +1,4 @@
-********# Case Study 1:  TO SHIP OR NOT TO SHIP
+# Case Study 1:  TO SHIP OR NOT TO SHIP
 Rachel works as a Quality Assurance Engineer at a large electronics company. She is responsible for the final testing of her company's servers and is a part of team which decides when new products will be shipped to distributors for sale.
 
 Rachel's company has a contract with another company which makes the chips which are incorporated into the servers Rachel's company makes. 
@@ -21,8 +21,7 @@ Sol-I would choose to go for solution 3.<br>
     According to canon 1, 5 one firm should sincerely look for the for the gain of trust and have a fair competition.<br>
 <pre>
 
-
-### Team member-2
+###Team member-2
 Roll no:146
 
 <pre>
@@ -38,6 +37,3 @@ Sol- The possible solutions are:
 Q3.Mention which solution did you choose justify relating it to NSPE canons/code of ethics?<br>
 Sol-As per solution:I choose canon 1 for 1st solution  and cannon 5 for 2nd solution<br>
 <br>
-
-
-
