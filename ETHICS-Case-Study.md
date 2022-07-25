@@ -21,7 +21,7 @@ Sol-I would choose to go for solution 3.<br>
     According to canon 1, 5 one firm should sincerely look for the for the gain of trust and have a fair competition.<br>
 <pre>
 
-# Team member-2
+###  Team member 2:
 Roll no:146
 
 
