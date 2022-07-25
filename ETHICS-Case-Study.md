@@ -7,32 +7,17 @@ Rachel's company has a contract with another company which makes the chips which
 ### Team Member 1 :
 RollNo:118
 
-<pre>
- Q1.What is the Ethical Dilemma in the case study ?<br>
-Sol-The dilemma in the case study is whether Quality Assurance Engineer Rachel should ship that product or not, which are not assured to be defect free.<br>
-<br>
- Q2.What are the possible solutions? <br>
-Sol-1.She can ship product with higher likelihood of failure resulting in data loss of the customer.<br>
-    2.She can urge the management to break the contract and tie up with other company for better test assured product.<br
-    3.She should only ship the products having no chances that it will malfunction cause nay harm to the customer.<br>
-<br>
-Q3.Mention which solution did you choose? Justify by relating it to NSPE canons/code of ethics.<br>
+
+ Q1.What is the Ethical Dilemma in the case study ?
+Sol-The dilemma in the case study is whether Quality Assurance Engineer Rachel should ship that product or not, which are not assured to be defect free.
+
+ Q2.What are the possible solutions
+Sol-1.She can ship product with higher likelihood of failure resulting in data loss of the customer.
+    2.She can urge the management to break the contract and tie up with other company for better test assured product.
+    3.She should only ship the products having no chances that it will malfunction cause nay harm to the customer.
+
+Q3.Mention which solution did you choose? Justify by relating it to NSPE canons/code of ethics.
 Sol-I would choose to go for solution 3.<br>
-    According to canon 1, 5 one firm should sincerely look for the for the gain of trust and have a fair competition.<br>
+    According to canon 1, 5 one firm should sincerely look for the for the gain of trust and have a fair competition.
 <pre>
 
-###  Team member 2:
-Roll no:146
-
-
-
-Q1.what is the ethical dilemma in the case study?
-Sol- Rachel  has short period of time to conduct her quality control tests so she may not ship the product because it will cause malfunction and physical harm to customer.She would ship the product which can result in failure of data loss of customer.
-
-Q2.what are the possible solutions ?
-Sol- The possible solutions are:
-1.She can delay the supply of chip to customer.
-2.She can increase the number of workers for quality control tests.
-Q3.Mention which solution did you choose justify relating it to NSPE canons/code of ethics?
-Sol-As per solution:I choose canon 1 for 1st solution  and cannon 5 for 2nd solution
-<br>
