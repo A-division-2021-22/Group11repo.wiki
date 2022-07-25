@@ -44,3 +44,21 @@ Q3.Mention which solution did you choose?Justify by relating it to NSPE canons/c
 Sol-I choose the solution 1 as suggested by fundamental canon 1 and canon 5.
 
 
+### team member:3
+Roll no:111
+
+Q1.What is Ethical Dilemma in the case study?
+
+sol-1:The Ethical dilemma identified was ,to inform his boss regarding chips manufactured by other company will release in every 6 months.If this is the case there would be malfunction and cause physical harm to the customer.
+
+Q2.What are the possible solutions?
+
+Sol-a.Rachel needs to work with the other company to release the product within the given time period.
+
+b.Rachel needs to extend the time of the release of each next new product.
+
+Q3.Mention which solution did you choose? Justify relating by NSPE canon/code of ethics.
+
+Sol-I choose the solution 2 as suggested by canon 1 and 7. 
+
+
