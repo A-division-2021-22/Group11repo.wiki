@@ -9,15 +9,36 @@ RollNo:118
 
 
  Q1.What is the Ethical Dilemma in the case study ?
+
 Sol-The dilemma in the case study is whether Quality Assurance Engineer Rachel should ship that product or not, which are not assured to be defect free.
 
  Q2.What are the possible solutions
+
 Sol-1.She can ship product with higher likelihood of failure resulting in data loss of the customer.
     2.She can urge the management to break the contract and tie up with other company for better test assured product.
     3.She should only ship the products having no chances that it will malfunction cause nay harm to the customer.
 
 Q3.Mention which solution did you choose? Justify by relating it to NSPE canons/code of ethics.
+
 Sol-I would choose to go for solution 3.
     According to canon 1, 5 one firm should sincerely look for the for the gain of trust and have a fair competition.
+
+
+### Team member:2
+Rollno:155
+
+Q1.What is the Ethical Dilemma in the case study?
+
+Sol-The Ethical dilemma in this case study is whether rachel should ship the chips or not.She has a short amount of time between the release of each next new product.Rachel is sending out products that has possibility of causing physical harm to the customer.
+
+Q2.What are the possible solutions?
+
+Sol-1:a.Rachel can extend the time limit for the final testing of the company's servers.
+b.To ask higher executive to revamp the business model to make it every 8 months so that they have more time.
+Sol-2:Rachel should check the product before shipping.
+
+Q3.Mention which solution did you choose?Justify by relating it to NSPE canons/code of ethics.
+
+Sol-I choose the solution 1 as suggested by fundamental canon 1 and canon 5.
 
 
