@@ -34,7 +34,9 @@ Sol-The Ethical dilemma in this case study is whether rachel should ship the chi
 Q2.What are the possible solutions?
 
 Sol-1:a.Rachel can extend the time limit for the final testing of the company's servers.
+
 b.To ask higher executive to revamp the business model to make it every 8 months so that they have more time.
+
 Sol-2:Rachel should check the product before shipping.
 
 Q3.Mention which solution did you choose?Justify by relating it to NSPE canons/code of ethics.
