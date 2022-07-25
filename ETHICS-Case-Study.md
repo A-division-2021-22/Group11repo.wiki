@@ -17,7 +17,7 @@ Sol-1.She can ship product with higher likelihood of failure resulting in data l
     3.She should only ship the products having no chances that it will malfunction cause nay harm to the customer.
 
 Q3.Mention which solution did you choose? Justify by relating it to NSPE canons/code of ethics.
-Sol-I would choose to go for solution 3.<br>
+Sol-I would choose to go for solution 3.
     According to canon 1, 5 one firm should sincerely look for the for the gain of trust and have a fair competition.
-<pre>
+
 
