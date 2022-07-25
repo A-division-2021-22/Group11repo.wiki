@@ -24,7 +24,7 @@ Sol-I would choose to go for solution 3.
     According to canon 1, 5 one firm should sincerely look for the for the gain of trust and have a fair competition.
 
 
-### Team member:2
+### Team Member:2
 Rollno:155
 
 Q1.What is the Ethical Dilemma in the case study?
@@ -44,7 +44,7 @@ Q3.Mention which solution did you choose?Justify by relating it to NSPE canons/c
 Sol-I choose the solution 1 as suggested by fundamental canon 1 and canon 5.
 
 
-### team member:3
+### Team Member:3
 Roll no:111
 
 Q1.What is Ethical Dilemma in the case study?
